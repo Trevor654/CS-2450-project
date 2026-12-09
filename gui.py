@@ -45,7 +45,7 @@ class Gui:
 
         #Input related buttons and fields
         self.input_field_text = Label(self.root, text="When needed, input text in the box below",font=('Arial', 8), width=36, bg=self.off_color)
-        self.input_container = Label(self.root,font=('Arial', 8),width=10)
+        self.input_container = Label(self.root,font=('Arial', 8),width=10, bg=self.off_color)
         self.input_field = Entry(self.input_container, width=16, font=('Arial', 13), state="disabled", bg=self.off_color, disabledbackground=self.off_color)
         self.enter_value = Button(self.input_container, text="Enter", font=('Arial', 13), width=6, height=1, state="disabled", bg=self.off_color, command=self.get_input)
 
@@ -55,7 +55,7 @@ class Gui:
                                 self.primary_color_picker,self.off_color_picker,self.new_window_button,
                                 self.output_box,self.output_box_text,self.error_text,
                                 self.file_upload_button,self.run_button,self.input_field_text,
-                                self.edit_file_button,self.reset_button,self.input_field,self.enter_value,
+                                self.edit_file_button,self.reset_button,self.input_field,self.enter_value,self.input_container
                                 ]
 
         #Welcome to program text
